@@ -36,7 +36,7 @@ Para testarmos se deu certo, voltamos para a página inicial da aplicação. Exi
 Olha como ficou (se deu certo 🤦‍♂️):
 [[https://github.com/asserdna/chatbot_workshop/blob/master/img/teste_sentenca.png]]
 Ainda tem a opção de testar se reconheceu e ainda ver exatamente como wit.ai vai retornar (dai mostra o JSON que irá retornar pra outra aplicação [spoiler: Hubot] que está consumindo do wit.ai).
-[[https://github.com/asserdna/chatbot_workshop/blob/master/img/intent_saudacao_retorno.png]]
+[[https://github.com/asserdna/chatbot_workshop/blob/master/img/teste_sentenca_retorno.png]]
 
 Com isso já temos o núcleo do robozinho, que vai reconhecer os "olá"s do nosso futuro chatbot.
 Nestas sessões abaixo, vamos aprofundar mais e mostrar outros reconhecimentos:
