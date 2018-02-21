@@ -5,6 +5,7 @@ Wit.ai é de fácil configuração! Aqui vamos criar nossa aplicação, que vai 
 ## Como criar uma aplicação?
 
 Após criar a conta no [https://wit.ai/](https://wit.ai/), é preciso criar um APP
+[[https://github.com/asserdna/chatbot_workshop/img/add_app.png|alt=Add App]]
 
 
 
