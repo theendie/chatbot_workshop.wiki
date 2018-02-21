@@ -57,11 +57,3 @@ Nestas sessões abaixo, vamos aprofundar mais e mostrar outros reconhecimentos:
 
 
 by: @andressa
-
-***
-
-***
-
-***
-
-***
