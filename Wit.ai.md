@@ -5,25 +5,27 @@ Wit.ai é de fácil configuração! Aqui vamos criar nossa aplicação e configu
 
 ## Como criar uma aplicação?
 
-
+### Criar
 Após criar a conta no [https://wit.ai/](https://wit.ai/), é preciso criar um APP
 [[https://github.com/asserdna/chatbot_workshop/blob/master/img/new_app.png]]
 
-
+### Configurar
 É preciso escolher informações importantes como: nome, descrição, lingua e se a aplicação é pública ou privada.
 Neste caso vamos fazer pública. 👍 
 [[https://github.com/asserdna/chatbot_workshop/blob/master/img/configuracao_inicial.png]]
 
-
+### Página inicial
 Então, teremos a página inicial da nova aplicação:
 [[https://github.com/asserdna/chatbot_workshop/blob/master/img/pagina_inicial.png]]
 
 
 ## Como configurar as intenções?
+
+### Intenção
 Na página inicial, logo que criamos a aplicação, já temos 1 intenção criada. Esta intenção está vazia, mas é por ela que podemos iniciar nosso mapeamento de **saudações**!
 [[https://github.com/asserdna/chatbot_workshop/blob/master/img/intent_vazio.png]]
 
-
+### Configurar intenção
 Clicando no botão _intent_, vemos as informações da intenção. Neste caso, está vazio e no modo default: _trait_, usado para reconhecer _traços_.
 
 
@@ -39,6 +41,7 @@ Na parte _keywords_, temos uma coluna de **keywords** e ao lado temos outra colu
 [[https://github.com/asserdna/chatbot_workshop/blob/master/img/palavras_chave.png]]
 
 
+### Testar sentença
 Para testarmos se deu certo, voltamos para a página inicial da aplicação. Existe a parte _Test how your app understands a sentence_ ("Como seu app entende uma sentença"), que é justamente para escrevermos as frases e testarmos se nosso wit.ai conseguiu entender como queríamos que ele entendesse.
 Olha como ficou (se deu certo 🤦‍♂️):
 [[https://github.com/asserdna/chatbot_workshop/blob/master/img/teste_sentenca.png]]
@@ -46,6 +49,7 @@ Ainda tem a opção de testar se reconheceu e ainda ver exatamente como wit.ai v
 [[https://github.com/asserdna/chatbot_workshop/blob/master/img/teste_sentenca_retorno.png]]
 
 
+### Outras intenções
 Com isso já temos o núcleo do robozinho, que vai reconhecer os "olá"s do nosso futuro chatbot.
 Nestas sessões abaixo, vamos aprofundar mais e mostrar outros reconhecimentos:
 [colocar links aqui] 
