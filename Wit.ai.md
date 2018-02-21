@@ -53,6 +53,3 @@ Ainda tem a opção de testar se reconheceu e ainda ver exatamente como wit.ai v
 Com isso já temos o núcleo do robozinho, que vai reconhecer os "olá"s do nosso futuro chatbot.
 Nestas sessões abaixo, vamos aprofundar mais e mostrar outros reconhecimentos:
 * [Intenção para saber previsão de tempo](https://github.com/asserdna/chatbot_workshop/wiki/Query-de-Tempo)
-
-
-by: @andressa
