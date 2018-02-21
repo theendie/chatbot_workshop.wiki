@@ -4,8 +4,11 @@ Wit.ai é de fácil configuração! Aqui vamos criar nossa aplicação, que vai 
 
 ## Como criar uma aplicação?
 
+Após criar a conta no [https://wit.ai/](https://wit.ai/), é preciso criar um APP
 
-##Como configurar as intenções?
+
+
+## Como configurar as intenções?
 
 
 
