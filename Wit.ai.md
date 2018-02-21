@@ -43,7 +43,7 @@ Na parte _keywords_, temos uma coluna de **keywords** e ao lado temos outra colu
 
 ### Testar sentença
 Para testarmos se deu certo, voltamos para a página inicial da aplicação. Existe a parte _Test how your app understands a sentence_ ("Como seu app entende uma sentença"), que é justamente para escrevermos as frases e testarmos se nosso wit.ai conseguiu entender como queríamos que ele entendesse.
-Olha como ficou (se deu certo 🤦‍♂️):
+Olha como ficou (se deu certo 🤓):
 [[https://github.com/asserdna/chatbot_workshop/blob/master/img/teste_sentenca.png]]
 Ainda tem a opção de testar se reconheceu e ainda ver exatamente como wit.ai vai retornar (dai mostra o JSON que irá retornar pra outra aplicação [spoiler: Hubot] que está consumindo do wit.ai).
 [[https://github.com/asserdna/chatbot_workshop/blob/master/img/teste_sentenca_retorno.png]]
