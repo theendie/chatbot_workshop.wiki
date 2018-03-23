@@ -25,6 +25,9 @@ Então, teremos a página inicial da nova aplicação:
 Na página inicial, logo que criamos a aplicação, já temos 1 intenção criada. Esta intenção está vazia, mas é por ela que podemos iniciar nosso mapeamento de **saudações**!
 [[https://github.com/asserdna/chatbot_workshop/blob/master/img/intent_vazio.png]]
 
+### Criar intenção nova
+[TODO]
+
 ### Configurar intenção
 Clicando no botão _intent_, vemos as informações da intenção. Neste caso, está vazio e no modo default: _trait_, usado para reconhecer _traços_.
 
