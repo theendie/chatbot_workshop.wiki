@@ -23,5 +23,7 @@ Adicionariamos no arquivo `.env` o seguinte:
 `ROOM=chatbot_workshop/Lobby`.
 
 ### Gerando um `TOKEN`
-
-
+* Vá para: https://developer.gitter.im/ e faça Sign in.
+* Voce sera redirecionado para https://developer.gitter.im/apps, onde aparecerá seu Personal Access Token, este valor que usaremos como a variavel `TOKEN` do nosso adaptador.
+Adicionariamos no arquivo `.env` o seguinte:  
+`TOKEN=TOKEN_FALSO_DE_EXEMPLO`.
