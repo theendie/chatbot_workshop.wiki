@@ -35,3 +35,4 @@ Dentro do arquivo zip temos os seguinte arquivos:
 └── start.sh
 ```
 
+Rode a aplicaçao uma vez para verificar se tudo está OK. Caso tenha docker, é só ir na pasta pelo terminal e digitar o seguinte comando `sh start.sh`, caso tenha instalado com nome rode este comando `npm start`.
