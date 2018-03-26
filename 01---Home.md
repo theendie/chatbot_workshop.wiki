@@ -5,4 +5,8 @@ Tentamos simplificar o maximo possível a parte de programaçao, mas ainda se fa
 Para rodar a aplicaçao voce precisará preparar o ambiente, auxilio sobre como fazer isso é encontrado [AQUI](https://github.com/asserdna/chatbot_workshop/wiki/02-Preparando-ambiente)
 
 ## Como o workshop foi estruturado
-Dividimos o workshop em alguns passos, e eles sao encontrado nesta Wiki. O Formato do workshop vai ser Aprender Fazendo, Codando por Exemplo. O objetivo é fomentar discussoes entre os pares, e caso precisem de algum auxílio podem contar com a ajuda dos facilitadores.
+Dividimos o workshop em alguns passos, e eles sao encontrado nesta Wiki. O Formato do workshop vai ser Aprender Fazendo, Codando por Exemplo. O objetivo é fomentar discussoes entre os pares, e caso precisem de algum auxílio podem contar com a ajuda dos facilitadores.  
+Os facilitadores explicarao sobre um topico, e teremos um tempo para brincar com o que foi explicado. Aí passaremos para o próximo tópico, e repetiremos este processo até finalizarmos o workshop.  
+
+## Feedbacks
+Durante esse tempo juntos voces descobrirao várias maneiras de melhorarmos este workshop, portanto, qualquer feedback a qualquer hora será extremamente bem vindo.
