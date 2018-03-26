@@ -1,4 +1,16 @@
-Node 8+
+Explicaremos duas maneiras pelas quais podemos rodar a nossa aplicaçao.
+# Docker (RECOMENDADA)
+## Instalando Docker
+Tudo o que precisamos fazer é instalar o Docker CE de acordo com a [documentaçao OFICIAL](https://docs.docker.com/install/#supported-platforms) ou clicar no link abaixo de acordo com a sua plataforma
+* [MACOS](https://docs.docker.com/docker-for-mac/install/) ou `brew cask install docker`
+* [Windows 10](https://docs.docker.com/docker-for-windows/install/)
+* [CentOS](https://docs.docker.com/install/linux/docker-ce/centos/)
+* [Debian](https://docs.docker.com/install/linux/docker-ce/debian/)
+* [Fedora](https://docs.docker.com/install/linux/docker-ce/fedora/)
+* [Ubuntu](https://docs.docker.com/install/linux/docker-ce/ubuntu/)
+
+# Node
+
 // CASE NODE INSTALADO NÃO SEJA UMA VERSÃO recomendamos: https://github.com/creationix/nvm
 
 ```
