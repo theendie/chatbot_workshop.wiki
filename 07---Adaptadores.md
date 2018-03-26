@@ -26,5 +26,6 @@ Adicionariamos no arquivo `.env` o seguinte:
 * Vá para: https://developer.gitter.im/ e faça Sign in.
 * Voce sera redirecionado para https://developer.gitter.im/apps, onde aparecerá seu Personal Access Token, este valor que usaremos como a variavel `TOKEN` do nosso adaptador.
 Adicionariamos no arquivo `.env` o seguinte:  
-`TOKEN=TOKEN_FALSO_DE_EXEMPLO`.
+`TOKEN=TOKEN_FALSO_DE_EXEMPLO`.  
+
 ![Gitter Personal Token Example](https://github.com/asserdna/chatbot_workshop/blob/master/img/gitter_personal_token.png)
