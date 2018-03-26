@@ -1,6 +1,7 @@
 # Integrando o Wit.ai com o Hubot
 ## API
 O Wit.ai possui uma API que pode ser usada para processar as mensagens, basta clicar na aba Settings do seu projeto que voce obtem instrucoes de como fazer.
+[[https://github.com/asserdna/chatbot_workshop/blob/master/img/wit-ai-settings-tab.png]]
 
 ## node-wit (RECOMENDADA)
 Neste workshop utilizaremos a biblioteca [node-wit](https://github.com/wit-ai/node-wit) para processar nossas mensagens. A instalaçao é bem facil:  
