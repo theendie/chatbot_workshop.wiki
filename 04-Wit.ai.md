@@ -1,32 +1,32 @@
 
-**Wit.ai** é a **Natural Language Processing** (_Processamento de Linguagem Natural_) utilizada neste workshop. Seu objetivo é entender a _intenção_ do usuário, ou seja, o que ele quis dizer com a mensagem analisada. Existem muitas maneiras de tentar entender o que usuário quer dizer, Wit.ai é apenas 1 ferramenta das muitas que existem no mercado.
+**Wit.ai** é a **Natural Language Processing** (_Processamento de Linguagem Natural_) utilizada neste workshop. Seu objetivo é entender a _intenção_ do usuário, ou seja, o que ele quis dizer com a mensagem analisada. Existem muitas maneiras de tentar entender o que usuário quer dizer, Wit.ai é apenas 1 ferramenta das muitas que existem no mercado. Mesmo utilizando o Wit.ai, existem também muitas maneiras de entender a sentença da mensagem mandada pelo usuário.
 
-Wit.ai é de fácil configuração! Aqui vamos criar nossa aplicação e configurá-la para que ela entenda quando o usuário manda uma saudação, retornando o que foi reconhecido!
+Wit.ai é de fácil configuração! Aqui vamos criar nossa aplicação e configurá-la para que ela entenda quando o usuário manda uma saudação, retornando o que foi reconhecido! Segue abaixo o passo-a-passo.
 
-## Como criar uma aplicação?
+## 1. Como criar uma aplicação?
 
-### Criar
+### 1.1  Criar projeto
 Após criar a conta no [https://wit.ai/](https://wit.ai/), é preciso criar um APP
 [[https://github.com/asserdna/chatbot_workshop/blob/master/img/new_app.png]]
 
-### Configurar
+### 1.2 Configurar
 É preciso escolher informações importantes como: nome, descrição, lingua e se a aplicação é pública ou privada.
 Neste caso vamos fazer pública. 👍 
 [[https://github.com/asserdna/chatbot_workshop/blob/master/img/configuracao_inicial.png]]
 
-### Página inicial
+### [Resultado] Página inicial
 Então, teremos a página inicial da nova aplicação:
 [[https://github.com/asserdna/chatbot_workshop/blob/master/img/pagina_inicial.png]]
 
 
-## Como configurar as intenções?
+## 2. Como configurar as entidades?
 
-### Intenção
-Na página inicial, logo que criamos a aplicação, já temos 1 intenção criada. Esta intenção está vazia, mas é por ela que podemos iniciar nosso mapeamento de **saudações**!
+### Entidade Padrão
+Na página inicial, logo que criamos a aplicação, já temos 1 entidade criada. Esta entidade está vazia, mas é por ela que podemos iniciar nosso mapeamento de **saudações**!
 [[https://github.com/asserdna/chatbot_workshop/blob/master/img/intent_vazio.png]]
 
 ### Criar intenção nova
-[TODO]
+É possível criar novas 
 
 ### Configurar intenção
 Clicando no botão _intent_, vemos as informações da intenção. Neste caso, está vazio e no modo default: _trait_, usado para reconhecer _traços_.
