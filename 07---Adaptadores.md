@@ -14,8 +14,9 @@ Usaremos este [adaptador](https://github.com/kcjpop/hubot-gitter) para integrar 
 ## Plugando o adaptador Gitter no Hubot
 * Instale o `hubot-gitter`, digitando o seguinte comando na pasta raiz do projeto: `npm install hubot-gitter`.
 * Abra o arquivo `package.json` e substitua a linha `"start": "npm run hubot"` por `"start": "npm run hubot -- -a gitter"`
-* Agora precisamos adicionar duas novas variaveis de ambientes: `ROOM` e `TOKEN`. sendo `ROOM` a sala que voce quer conectar seu bot e `TOKEN` um token de acesso para o Gitter.
-Pronto! Quando voce rodar novamente a sua aplicaçao voce já pode conversar com o seu robo através da sala escolhida.
+* Agora precisamos adicionar duas novas variaveis de ambientes: `ROOM` e `TOKEN`. sendo `ROOM` a sala que voce quer conectar seu bot e `TOKEN` um token de acesso para o Gitter.  
+  
+*Pronto!* Quando voce rodar novamente a sua aplicaçao voce já pode conversar com o seu robo através da sala escolhida.
 
 ### Descobrindo a `ROOM`
 Caso quisessemos adicionar um robo no canal `https://gitter.im/chatbot_workshop/Lobby` a variavel `ROOM` é tudo que vem depois do `https://gitter.im/`, ou seja `chatbot_workshop/Lobby`.
