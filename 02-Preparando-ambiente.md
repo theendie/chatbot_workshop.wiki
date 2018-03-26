@@ -17,3 +17,18 @@ Caso voce já tenha Node em uma versao anterior a 8 e nao queira/possa atualizar
 
 # Criando o Chatbot
 Para melhor aproveitar nosso tempo neste workshop, disponibilizamos a estrutura inicial do projeto [AQUI](https://github.com/asserdna/chatbot_workshop/releases/download/0.0.1/witai-chatbot.zip). É só baixar, deszipar e Pronto! Já podemos começar a ensinar o nosso robozinho a falar.
+
+Dentro do arquivo zip temos os seguinte arquivos:
+```
+.
+├── Dockerfile
+├── dotenv.sh
+├── external-scripts.json
+├── package-lock.json
+├── package.json
+├── src
+│   ├── parser.js
+│   └── scripts
+│       └── hubot.js
+└── start.sh
+```
