@@ -6,6 +6,7 @@ O Wit.ai possui uma API que pode ser usada para processar as mensagens, basta cl
 ## node-wit (RECOMENDADA)
 Neste workshop utilizaremos a biblioteca [node-wit](https://github.com/wit-ai/node-wit) para processar nossas mensagens. A instalaçao é bem facil:  
 * `npm install --save node-wit`  
+* adicione no `.env` o token da sua aplicacao do WIT, no exemplo da figura acima seria: `WIT_ACCESS_TOKEN=TOKEN_FALSO`
 * crie um arquivo chamado `wit.js` e cole o seguinte:  
 ```js
 const { Wit } = require('node-wit');
