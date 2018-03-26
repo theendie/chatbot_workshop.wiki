@@ -1,5 +1,5 @@
 
-**Wit.ai** é a **Natural Language Processing** (_Processamento de Linguagem Natural_) utilizada neste workshop. Seu objetivo é entender uma sentença (mensagem do usuário) e devolver uma analise do que foi reconhecido. Existem muitas maneiras de tentar entender o que usuário quer dizer, Wit.ai é apenas 1 ferramenta das muitas que existem no mercado. Mesmo utilizando o Wit.ai, existem também muitas maneiras de entender a sentença da mensagem mandada pelo usuário.
+**Wit.ai** é a **Natural Language Processing** (_Processamento de Linguagem Natural_) utilizada neste workshop. Seu objetivo é entender uma sentença (mensagem do usuário) e devolver uma analise do que foi reconhecido. Existem muitas maneiras de tentar entender o que usuário quer dizer, Wit.ai é apenas 1 ferramenta das muitas que existem no mercado. Mesmo utilizando o Wit.ai, existem também muitas maneiras de mapear esta sentença.
 
 Wit.ai é de fácil configuração! Aqui vamos criar nossa aplicação e configurá-la para que seja analisado uma mensagem e retornando o que foi reconhecido! Segue abaixo o passo-a-passo.
 
