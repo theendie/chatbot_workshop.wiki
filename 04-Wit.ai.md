@@ -14,7 +14,7 @@ Neste caso vamos fazer pública. 👍
 [[https://github.com/asserdna/chatbot_workshop/blob/master/img/configuracao_inicial.png]]
  
 ### Pega o TOKEN!
-Para a integração entre o Hubot e o Wit.AI (#SPOILER) precisamos encontrar o TOKEN! Basta ir, no seu projeto, em Settings -> API Details, tem um campo chamado **Server Access Token**.
+Para a integração entre o Hubot e o Wit.AI (_#SPOILER_) precisamos encontrar o TOKEN! Basta ir, no seu projeto, em **Settings** -> **API Details**, tem um campo chamado **Server Access Token**.
 
 [[https://github.com/asserdna/chatbot_workshop/blob/master/img/witai_token.png]]
 
