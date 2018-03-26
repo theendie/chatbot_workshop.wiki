@@ -23,6 +23,6 @@ const { processNaturalLanguage } = require('./wit');
 
 exports.answer = async message => {
   const proccessedMessage = await processNaturalLanguage(message);
-  return answer(JSON.stringfy(proccessedMessage));
+  return JSON.stringify(proccessedMessage);
 };
 ```
