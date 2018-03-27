@@ -13,6 +13,7 @@ Após criar a conta no [https://wit.ai/](https://wit.ai/), é preciso criar um A
 ### Configurar
 É preciso escolher informações importantes como: nome, descrição, lingua e se a aplicação é pública ou privada.
 Neste caso vamos fazer pública. 👍 
+**LEMBRE-SE DE COLOCAR O IDIOMA PORTUGUES**
 [[https://github.com/asserdna/chatbot_workshop/blob/master/img/configuracao_inicial.png]]
  
 ### Pega o TOKEN!
