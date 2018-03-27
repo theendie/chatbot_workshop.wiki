@@ -1,7 +1,3 @@
-### Página inicial
-Então, teremos a página inicial da nova aplicação:
-[[https://github.com/asserdna/chatbot_workshop/blob/master/img/pagina_inicial.png]]
- 
 ## 1. Como criar entidades 
 
 Na página inicial, logo que criamos a aplicação, já temos 1 entidade criada ("Entity"). Mas é legal criarmos as nossas próprias entidades.
