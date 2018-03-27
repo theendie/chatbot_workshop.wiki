@@ -1,6 +1,6 @@
 Explicaremos duas maneiras pelas quais podemos rodar a nossa aplicaçao.
 # Preparando o ambiente
-Você pode escolha *uma* das opçoes abaixo. Nao é necessario seguir as duas.
+Você pode escolha **uma** das opçoes abaixo. Nao é necessario seguir as duas.
 
 ## Docker (RECOMENDADA)
 Tudo o que precisamos fazer é instalar o Docker CE de acordo com a [documentaçao OFICIAL](https://docs.docker.com/install/#supported-platforms) ou clicar no link abaixo de acordo com a sua plataforma
@@ -11,7 +11,7 @@ Tudo o que precisamos fazer é instalar o Docker CE de acordo com a [documentaç
 * [Fedora](https://docs.docker.com/install/linux/docker-ce/fedora/)
 * [Ubuntu](https://docs.docker.com/install/linux/docker-ce/ubuntu/)
 
-## **OU** Node
+## OU Node
 Para rodar nossa aplicaçao precisaremos do Node em sua versao **8 ou superior**.  
 Instale o Node LTS de acordo com a [documentaçao OFICIAL](https://nodejs.org/en/download/)
 
