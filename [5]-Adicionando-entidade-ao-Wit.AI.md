@@ -17,4 +17,5 @@ Logo no início da página principal, temos um campo de validação da sentença
 [[https://github.com/asserdna/chatbot_workshop/blob/master/img/greeting_keywords.png]]
 Aqui é importante notar também os diversos tipos de estratégia de pesquisa. Aqui usaremos mais keywords (que são os dicionários).
 
-
+### Que tal tu fazer agora os tchaus e até mais? 
+Dica: Utilize o nome da Entidade e chave como 'farewell'.
