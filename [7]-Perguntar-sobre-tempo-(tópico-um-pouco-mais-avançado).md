@@ -16,3 +16,5 @@ No **Wit.AI**, precisamos desta estrutura:
 
 essa entidade é do próprio **Wit.ai**, para mapea-lá basta procurar alguma palavra tipo 'amanhã' (que remeta a data) e esta entidade vai aparecer automaticamente. Lembre-se que é de suma importância que a linguagem do projeto esteja em portugues para que reconheça palavras em português (amanhã, hoje, segunda-feira, etc).
 
+No nosso repositório, utilizamos uma estrutura que seria de mais fácil entendimento, uma vez que a parte mais complicada desta solução é o parser de um JSON gigante (de previsão de tempo). Segue abaixo a estrutura que fizemos para facilitar o estudo do código:
+
