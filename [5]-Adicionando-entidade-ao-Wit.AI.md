@@ -13,8 +13,8 @@ Logo no início da página principal, temos um campo de validação da sentença
 [[https://github.com/asserdna/chatbot_workshop/blob/master/img/greeting_created.png]]
 **1.3. Dentro da entidade existe uma estrutura parecida com dicionário (chave, valor):**
 [[https://github.com/asserdna/chatbot_workshop/blob/master/img/greeting_created.png]]
-**1.4. Wi.ai vai reconhecer qualquer um dos sinônimos e retornar a chave correta:**
+**1.4. Wit.ai vai reconhecer qualquer um dos sinônimos e retornar a chave correta:**
 [[https://github.com/asserdna/chatbot_workshop/blob/master/img/greeting_keywords.png]]
-
+Aqui é importante notar também os diversos tipos de estratégia de pesquisa. Aqui usaremos mais keywords (que são os dicionários).
 
 
