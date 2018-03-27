@@ -3,7 +3,7 @@
 
 ## Começando a brincadeira
 Voce pode seguir a [documentacao oficial](https://hubot.github.com/docs/) para criar o seu hubot, mas nao recomendamos seguir este caminho.
-Para poupar tempo preparamos a configuraçao inicial para alavancar nosso trabalho de hoje. Voce pode baixar [AQUI](https://github.com/asserdna/chatbot_workshop/releases/download/0.0.1/witai-chatbot.zip), após deszipar voce verá a seguinte estrutura:
+Para poupar tempo preparamos a configuraçao inicial para alavancar nosso trabalho de hoje. Se voce ainda baixou o código inicial, coce pode baixar [AQUI](https://github.com/asserdna/chatbot_workshop/releases/download/0.0.1/witai-chatbot.zip), após deszipar voce verá a seguinte estrutura:
 ```
 ├── Dockerfile
 ├── dotenv.sh
