@@ -1,6 +1,6 @@
 ## 1. Como criar entidades 
 
-Na página inicial, logo que criamos a aplicação, já temos 1 entidade criada ("Entity"). Mas é legal criarmos as nossas próprias entidades.
+Na página inicial, logo que criamos a aplicação, já temos 1 entidade criada (Entity). Mas é legal criarmos as nossas próprias entidades.
 
 Logo no início da página principal, temos tópico para validação da sentença que iremos validar: 
 [[https://github.com/asserdna/chatbot_workshop/blob/master/img/sentence.png]]
