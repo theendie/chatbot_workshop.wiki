@@ -19,3 +19,5 @@ Aqui é importante notar também os diversos tipos de estratégia de pesquisa. A
 
 ### Que tal tu fazer agora os tchaus e até mais? 
 Dica: Utilize o nome da Entidade e chave como 'farewell'.
+
+Se criarmos apenas a Entidade, no terminal do Hubot vai retornar o objeto JSON do que foi reconhecido. Lembre-se de tratar o JSON na sua aplicação Hubot. No nosso código de apoio veja como fizemos.
