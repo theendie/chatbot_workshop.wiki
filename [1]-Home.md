@@ -10,3 +10,7 @@ Os facilitadores explicarao sobre um topico, e teremos um tempo para brincar com
 
 ## Feedbacks
 Durante esse tempo juntos voces descobrirao várias maneiras de melhorarmos este workshop, portanto, qualquer feedback a qualquer hora será extremamente bem vindo.
+
+## Contatos
+[@emoroni](https://github.com/eduardomoroni) - eduardomoroni@gmail.com
+[@asserdna](https://github.com/asserdna) - andressacruzn@gmail.com
